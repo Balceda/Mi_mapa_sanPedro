@@ -238,7 +238,7 @@
         function pop_locsppoblacion_17(feature, layer) {
             // 1. Obtener ID y Total
 			var id = feature.properties['ID'] || 'S/N';
-			var total = parseFloat(feature.properties['EDAD_TOTAL']) || 0;
+			var total = parseFloat(feature.properties['TOTAL_EDAD']) || 0;
 
 			// 2. Recorrer automáticamente EDAD_0 hasta EDAD_110
 			var etiquetas = [];
